@@ -1,0 +1,29 @@
+# Python virtual environments
+.venv/
+venv/
+venv312/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment/secrets
+.env
+.env.*
+
+# Uploaded/generated media
+uploads/*
+outputs/*
+models/*
+
+# Keep folder structure
+!uploads/.gitkeep
+!outputs/.gitkeep
+!models/.gitkeep
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
